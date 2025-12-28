@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+#fav-colors{
+    text-decoration: underline;
+    color:rgb(235, 34, 158)
+}
+.para-align{
+    text-align: center;
+}
+nav ul li{
+    list-style-type: none;
+   
+}
+div{
+    width:300px;
+    margin: 0 auto;
+    background-color: coral;
+}
+span{
+    color:red ;
+    text-transform: uppercase;
+    background-color: rgb(76, 246, 246);
+    height: 400px;
+    width: 700;
+}
+div img{
+    height: 300px;
+    width:500px;
+}
+nav ul{
+    display:flex;
+    justify-content: space-around;
+   /* gap:40px;*/
+}
+nav ul li a{
+    text-decoration: none;
+    padding: 8px 12px;
+    font-weight: bold;
+    color: aliceblue;
+}
+nav{
+    background-color: #f26464;
+    padding: 10px 20px;
+}
+nav ul li a:hover{
+    background-color: black;
+    border-radius: 4px;
+    color: antiquewhite;
+}
+
+h1,h3{
+    font-family:"Poppins",sans-serif;
+    font-style: italic;
+}

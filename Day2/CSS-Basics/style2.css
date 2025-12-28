@@ -1,0 +1,41 @@
+#back{
+    color: blue;
+    background-color:aqua;
+    border-radius: 4px;
+    border: none;
+}
+#red{
+    color: white;
+    background-color: red;
+    border-radius: 5px;
+    border: none;
+    
+
+}
+#green{
+    background-color: green;
+    border-radius: 10px;
+    color:white;
+    border: none;
+}
+#blue{
+    background-color: blue;
+    color: white;
+    border-radius: 2px;
+    border: none;
+
+}
+#red:hover{
+    background-color: rgb(239, 65, 65);
+}
+#green:hover{
+    transform: scale(1.1);
+}
+#blue:hover{
+    background-color:rgb(122, 122, 237);
+}
+div{
+    display: flex;
+    gap: 10px;
+     padding: 10px 20px 10px 0px;
+}

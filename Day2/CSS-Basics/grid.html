@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<style>
+    .container{
+        display: grid;
+        /*grid-template-columns: repeat(4,100px);*/
+       /* grid-template-columns: 100px 200px;*/
+        /*grid-template-columns: 1fr 2fr 3fr;*/grid-template-columns: repeat(8,1fr);
+        gap: 10px;
+        border: 1px solid black;
+        grid-template-columns: repeat(auto-fit,minmax(100px 1fr));
+    }
+    .items{
+        background-color: lightblue;
+        border:1px solid grey;
+        text-align: center;
+        padding: 20px;
+    }
+</style>
+
+</head>
+<body>
+    <div class="container">
+        <div class="items">1</div>
+        <div class="items">2</div>
+        <div class="items">3</div>
+        <div class="items">4</div>
+        <div class="items">5</div>
+        <div class="items">6</div>
+        <div class="items">7</div>
+        <div class="items">8</div>
+    </div>
+</body>
+</html>
